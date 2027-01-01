@@ -1,0 +1,51 @@
+customer_id,name,email,state,city,created_at
+CUST-0001,Brenda Alves,samuel32@example.net, rj ,Rocha,2026-10-24 13:49:43
+CUST-0002,Aurora Pastor,bandrade@example.org,SC,da Conceição,2026-09-19 06:42:14
+CUST-0003,Gael Henrique Silva,ccamara@example.net,MG,Abreu da Serra,2026-10-18 04:43:36
+CUST-0004,Dr. Eduardo Cunha,gustavo16@example.org,RJ,Ferreira Paulista,2026-11-03 13:05:12
+CUST-0005,Sra. Zoe Campos,jbarros@example.com, sp ,Oliveira do Oeste,2026-10-19 03:53:00
+CUST-0006,Ian Vargas,emanuel31@example.com,PR,Marques da Praia,2026-07-29 20:58:47
+CUST-0007,Sr. João Felipe Sampaio,pereiraluigi@example.net,SP,Castro,2026-09-12 19:33:42
+CUST-0008,Henry Rodrigues,daniel30@example.com,BA,da Mata de Minas,2026-08-06 02:57:47
+CUST-0009,Luara Cunha,pgoncalves@example.com,SC,da Luz,2026-07-26 10:05:38
+CUST-0010,Dra. Zoe da Luz,zpacheco@example.com,SP,Carvalho,2026-09-19 21:43:10
+CUST-0011,Benicio Camargo,liamvieira@example.net,MG,Peixoto de Minas,2026-09-01 04:35:14
+CUST-0012,Nina Moura,antonio18@example.com,RS,Camargo da Mata,2026-09-08 16:34:47
+CUST-0013,Agatha Silveira,melissa28@example.org,PR,Porto do Galho,2026-10-04 19:43:03
+CUST-0014,Marcelo Teixeira,valentinavasconcelos@example.net, rs ,Peixoto,2026-08-23 02:23:12
+CUST-0015,Daniel Fonseca,rhavi03@example.net, ba ,Barros,2026-10-23 06:17:32
+CUST-0016,Vitor Vargas,jose-miguelribeiro@example.com,RS,da Luz,2026-09-22 15:03:02
+CUST-0017,Mariana Cunha,ana-liviaguerra@example.net,SP,Macedo do Galho,2026-09-11 04:46:30
+CUST-0018,Henry Gabriel Azevedo,asafe98@example.org,RJ,Abreu,2026-07-16 03:00:00
+CUST-0019,Ana Liz da Conceição,andradebianca@example.org, ba ,da Mota,2026-10-13 19:44:42
+CUST-0020,Vitor Hugo Cardoso,yda-cruz@example.com,SC,Correia do Campo,2026-07-20 00:22:33
+CUST-0021,Maria Lima,umartins@example.org,RS,Araújo,2026-09-03 20:51:41
+CUST-0022,Sr. Josué Correia,stellamachado@example.org, rj ,Cirino Paulista,2026-09-12 20:53:09
+CUST-0023,Pedro Miguel Novaes,aragaovalentina@example.org,PR,Sá,2026-11-09 18:43:46
+CUST-0024,Nicolas Mendonça,zcunha@example.org,RJ,Garcia,2026-07-05 19:11:03
+CUST-0025,Julia Viana,bda-paz@example.net,RJ,Cassiano de Correia,2026-08-18 23:34:23
+CUST-0026,Vitor Hugo Araújo,danilo09@example.com,PE,Araújo,2026-11-26 14:13:44
+CUST-0027,Francisco Azevedo,rocharavy@example.com, rs ,Nunes,2026-08-11 09:48:00
+CUST-0028,Ana Cecília Pinto,leaorebeca@example.com,RS,Costela Alegre,2026-08-10 06:41:39
+CUST-0029,Caroline Rios,maria-cecilia51@example.org,SC,Pinto de Nunes,2026-12-01 21:22:19
+CUST-0030,Vitor Gabriel Cunha,joao51@example.org,RJ,da Paz da Serra,2026-09-09 04:53:22
+CUST-0031,Liz Pimenta,riosana-clara@example.net,MG,Carvalho,2026-08-14 03:30:08
+CUST-0032,Yuri Cassiano,alexia93@example.net, pr ,Costela Paulista,2026-09-19 06:53:51
+CUST-0033,Benjamim Borges,cda-mota@example.org,BA,Vargas Grande,2026-10-09 01:01:59
+CUST-0034,Enrico Sousa,tnovaes@example.com,PR,Camargo,2026-07-16 18:18:10
+CUST-0035,Srta. Ísis Andrade,juan62@example.org,SP,Fonseca do Norte,2026-11-17 07:33:13
+CUST-0036,Josué Rios,fogacajoana@example.net,SP,da Costa,2026-11-12 04:00:19
+CUST-0037,Noah Alves,brendaviana@example.com,BA,da Mata,2026-07-29 08:32:14
+CUST-0038,Srta. Maria Helena Andrade,mcamara@example.com,PR,das Neves de Goiás,2026-08-07 21:56:59
+CUST-0039,Evelyn Guerra,agatha14@example.com,RS,Rocha da Prata,2026-08-24 03:33:52
+CUST-0040,Danilo da Luz,viniciusandrade@example.org,PE,Ferreira Alegre,2026-09-08 22:26:34
+CUST-0041,Bruna Gomes,thomasaparecida@example.net, pe ,Abreu do Galho,2026-11-21 07:29:44
+CUST-0042,Fernanda Fonseca,qazevedo@example.com,MG,Ribeiro do Campo,2026-10-21 10:32:25
+CUST-0043,Thiago das Neves,zduarte@example.net,SC,Novaes Grande,2026-08-03 06:02:57
+CUST-0044,Maria Helena Rocha,ana-juliaguerra@example.net,BA,da Rosa,2026-08-17 12:18:51
+CUST-0045,Luna Martins,rmacedo@example.org,BA,Vieira de Vieira,2026-10-23 20:53:10
+CUST-0046,Antonella da Paz,francisco34@example.org,MG,Casa Grande,2026-07-09 03:21:23
+CUST-0047,Renan Pimenta,marqueskamilly@example.net,RJ,Silva,2026-10-17 22:18:01
+CUST-0048,Maria Liz da Cruz,anthonysa@example.org, rj ,Câmara da Serra,2026-11-03 02:13:13
+CUST-0049,Dra. Nicole Aragão,joaquimmarques@example.org,MG,Rios de Moura,2026-11-30 15:50:16
+CUST-0050,Luiza Sá,upimenta@example.net,BA,Novaes dos Dourados,2026-11-17 01:22:27
