@@ -1,0 +1,26 @@
+product_id,sku,product_name,category,unit_price,stock_qty
+PROD-0001,SKU-60432,Pariatur Odio,Livros,309.97,59
+PROD-0002,SKU-79352,Facilis Expedita,Esporte,486.31,110
+PROD-0003,SKU-11504,Tempore Harum,Eletronicos,350.3,68
+PROD-0004,SKU-44973,Quasi Placeat,Esporte,82.33,55
+PROD-0005,SKU-30730,Sunt Excepturi,Livros,31.43,92
+PROD-0006,SKU-44522,Harum Nulla,Moda,388.02,64
+PROD-0007,SKU-23947,Autem Illo,Esporte,425.48,64
+PROD-0008,SKU-89818,Ex Fugit,Casa,101.73,97
+PROD-0009,SKU-31174,Iusto Ipsum,Moda,478.04,118
+PROD-0010,SKU-79514,Quis Beatae,Eletronicos,311.4,62
+PROD-0011,SKU-12552,Deserunt Distinctio,Eletronicos,466.58,112
+PROD-0012,SKU-50306,Eveniet Molestiae,Casa,57.12,112
+PROD-0013,SKU-84364,Voluptate Dolor,Eletronicos,70.16,62
+PROD-0014,SKU-19071,Voluptatibus Error,Moda,389.84,16
+PROD-0015,SKU-96474,At Nesciunt,Livros,474.92,21
+PROD-0016,SKU-44741,Nemo Iure,Moda,439.94,54
+PROD-0017,SKU-37760,Quis Omnis,Moda,384.87,88
+PROD-0018,SKU-36365,Nesciunt Assumenda,Esporte,217.43,85
+PROD-0019,SKU-95180,Enim Nihil,Esporte,235.81,66
+PROD-0020,SKU-69177,Molestias Reprehenderit,Eletronicos,146.42,8
+PROD-0021,SKU-54313,Voluptatem Adipisci,Eletronicos,306.41,29
+PROD-0022,SKU-87128,Repellat Modi,Casa,33.28,90
+PROD-0023,SKU-92719,Perferendis Ab,Eletronicos,137.5,115
+PROD-0024,SKU-14117,Libero In,Esporte,63.2,30
+PROD-0025,SKU-46500,Molestias Nihil,Livros,130.59,16
