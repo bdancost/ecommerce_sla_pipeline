@@ -32,6 +32,16 @@ Como o SQLite não possui schemas nativos em um único arquivo `.db`, as três c
 - **Multiplicação por `100.0` nos percentuais:** no SQLite, divisão entre inteiros trunca o resultado (`1 / 2 = 0`), então o cálculo força ponto flutuante.
 - **Banco local fora do Git:** `data/warehouse.db` está no `.gitignore` e é recriado do zero pelos scripts.
 
+## Visualização dos indicadores
+
+Os gráficos abaixo são gerados por `src/plot_kpis.py`, lendo exclusivamente da camada `marts` (sem nenhum cálculo no Python):
+
+<img src="docs/charts/sla_por_transportadora.png" alt="SLA por Transportadora" width="750">
+
+<img src="docs/charts/sla_por_uf.png" alt="SLA por UF" width="750">
+
+<img src="docs/charts/receita_impactada_atraso.png" alt="Receita Impactada por Atraso" width="750">
+
 ## Como rodar do zero
 
 ```bash
